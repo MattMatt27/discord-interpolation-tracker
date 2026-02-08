@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  interpelosi:
+    build: .
+    container_name: interpelosi-bot
+    restart: unless-stopped
+    environment:
+      - DISCORD_TOKEN=${DISCORD_TOKEN}
+      - MIDJOURNEY_BOT_ID=${MIDJOURNEY_BOT_ID}
+      - MONITORED_CHANNELS=${MONITORED_CHANNELS}
+      - OUTPUT_DIR=${OUTPUT_DIR}
+    volumes:
+      - ./interpolation_outputs:/app/interpolation_outputs
+      - ./data:/app/data
+      - ./tracking_db.json:/app/tracking_db.json
+    env_file:
+      - .env

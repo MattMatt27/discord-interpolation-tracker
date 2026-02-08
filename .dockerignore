@@ -1,0 +1,25 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env
+venv
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Local data (will be mounted as volumes)
+tracking_db.json
+interpolation_outputs/
+
+# Development files
+.env
+*.log
+.DS_Store
+README.md
